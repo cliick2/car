@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autovanta | Everyday Car Care: Tyres, Fluids, Warning Lights and Service Basics</title>
+<meta name="description" content="Autovanta is an independent reading space about everyday car care: simple checks, how to read dashboard warning lights, tyre basics and when to see a mechanic.">
+
+<!-- Google AdSense / Google Ads script: paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--red:#C8202F;--red-d:#9E1824;--black:#15171A;--gray:#F1F2F4;--white:#fff;--text:#25282D;--muted:#5F656E;--line:#DEE0E4;--r:6px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'Barlow',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.75;font-size:17.5px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--red-d)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:700;line-height:1.05;color:var(--black);text-transform:uppercase;letter-spacing:.01em}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+header{background:var(--black);position:sticky;top:0;z-index:40}
+.bar{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.brand span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.8rem;text-transform:uppercase;letter-spacing:.02em}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:#BFC3CA;text-decoration:none;font-weight:500;font-size:.93rem}
+nav a:hover{color:#fff}
+.hero{background:var(--black);color:#fff;padding:64px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(3rem,6.5vw,5.4rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:#C3C7CE;font-size:1.13rem;max-width:520px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:15px 30px;border-radius:var(--r);font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:1.1rem;transition:background .2s}
+.btn:hover{background:var(--red-d)}
+.gauge{width:100%;max-width:420px;margin:0 auto;display:block}
+.layout{display:grid;grid-template-columns:230px 1fr;gap:56px;padding:64px 0 20px;align-items:start}
+.toc{position:sticky;top:96px;border-left:3px solid var(--line);padding-left:20px}
+.toc b{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.05rem;letter-spacing:.08em;margin-bottom:12px;color:var(--black)}
+.toc a{display:block;text-decoration:none;color:var(--muted);padding:5px 0;font-size:.95rem;font-weight:500}
+.toc a:hover{color:var(--red)}
+.content section{padding:0 0 64px}
+.content h2{font-size:clamp(2.1rem,3.6vw,3rem);margin-bottom:14px;padding-top:6px;border-top:4px solid var(--red);display:inline-block}
+.content h3{font-size:1.5rem;margin-bottom:8px}
+.content p{color:var(--muted);margin-bottom:18px}
+.lead p{font-size:1.1rem}
+.check{list-style:none;margin:6px 0 4px}
+.check li{padding:14px 0 14px 44px;border-bottom:1px solid var(--line);position:relative;color:var(--text)}
+.check li b{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.25rem;color:var(--black)}
+.check li::before{content:"";position:absolute;left:4px;top:23px;width:15px;height:8px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);margin-top:10px}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);font-size:.96rem;vertical-align:top}
+th{background:var(--black);color:#fff;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:1rem}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--black)}
+.lights{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+.lt{border-radius:var(--r);padding:24px 22px;color:#fff}
+.lt.r{background:#B3202C}
+.lt.y{background:#E1A400;color:#1A1A1A}
+.lt.g{background:#2E8B57}
+.lt h3{color:inherit;font-size:1.6rem}
+.lt p{color:inherit;font-size:.95rem;margin:0;opacity:.95}
+.pic{border-radius:var(--r);overflow:hidden;background:#b9bcc2;margin:6px 0 22px}
+.pic img{width:100%;height:340px;object-fit:cover}
+.sched{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:10px}
+.sd{padding:22px 18px;border-right:1px solid var(--line);background:var(--gray)}
+.sd:last-child{border-right:none}
+.sd b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.sd p{font-size:.92rem;margin:0;line-height:1.55}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#b9bcc2}
+.gal img{width:100%;height:210px;object-fit:cover}
+.gal figcaption{font-size:.9rem;color:var(--muted);padding-top:8px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--black)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--red)}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:26px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--gray);border-left:5px solid var(--red);border-radius:var(--r);padding:30px 34px;margin-bottom:60px}
+.disclaimer h3{font-size:1.6rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+footer{background:var(--black);color:#9EA3AB;padding:54px 0 30px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:30px}
+.foot p{max-width:420px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.layout{grid-template-columns:1fr;gap:30px}
+.toc{position:static;display:flex;flex-wrap:wrap;gap:4px 18px;border-left:none;border-bottom:3px solid var(--line);padding:0 0 14px}
+.toc b{width:100%}
+.lights,.gal{grid-template-columns:1fr}
+.sched{grid-template-columns:1fr 1fr}
+.sd:nth-child(2){border-right:none}
+.sd:nth-child(n+3){border-top:1px solid var(--line)}
+.pic img{height:240px}
+.gal img{height:220px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Autovanta home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#C8202F"/><path d="M6 25a14 14 0 0 1 28 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M20 25l7-9" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="25" r="2.5" fill="#fff"/></svg>
+      <span>Autovanta</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#basics">Monthly checks</a></li>
+        <li><a href="#tyres">Tyres</a></li>
+        <li><a href="#lights">Warning lights</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Know your car. <em>Keep it going.</em></h1>
+      <p>Autovanta is an independent reading space about everyday car care. We explain simple checks, tyre basics and dashboard warning lights in plain language, so ownership feels calmer and better informed.</p>
+      <a class="btn" href="#about">Start reading</a>
+    </div>
+    <svg class="gauge" viewBox="0 0 420 300" role="img" aria-label="Car dashboard gauge illustration">
+      <circle cx="210" cy="160" r="130" fill="#1F2226" stroke="#33373D" stroke-width="6"/>
+      <path d="M95 225A130 130 0 0 1 325 225" fill="none" stroke="#3A3E44" stroke-width="14" stroke-linecap="round"/>
+      <path d="M95 225A130 130 0 0 1 250 52" fill="none" stroke="#C8202F" stroke-width="14" stroke-linecap="round"/>
+      <g stroke="#8A8F97" stroke-width="3" stroke-linecap="round"><path d="M210 40v18M110 82l12 12M310 82l-12 12M82 160h18M320 160h18"/></g>
+      <path d="M210 160L275 100" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="210" cy="160" r="12" fill="#C8202F"/>
+      <rect x="165" y="205" width="90" height="34" rx="6" fill="#15171A" stroke="#33373D"/>
+      <g fill="#C8202F" font-family="Barlow Condensed,sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="210" y="229">CHECK</text></g>
+    </svg>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <aside class="toc" aria-label="On this page">
+    <b>On this page</b>
+    <a href="#about">Why Autovanta</a>
+    <a href="#basics">Monthly checks</a>
+    <a href="#tyres">Tyre basics</a>
+    <a href="#fluids">Fluids at a glance</a>
+    <a href="#lights">Warning lights</a>
+    <a href="#service">Service rhythm</a>
+    <a href="#faq">Questions</a>
+    <a href="#disclaimer">Disclaimer</a>
+  </aside>
+
+  <div class="content">
+
+    <section id="about" class="lead">
+      <h2>Why Autovanta exists</h2>
+      <p>For many drivers, a car is both essential and a bit of a mystery. We press the pedals and trust it will work, until a light appears on the dashboard or a strange noise begins and we are not sure whether to worry.</p>
+      <p>Autovanta was created to make that knowledge approachable. Each section explains one practical topic, such as what to check once a month, how to read a tyre's condition or what the colours of warning lights usually mean.</p>
+      <p>We do not sell cars, parts or repair services, and we do not give professional mechanical advice. Your owner's manual and a qualified mechanic are always the best guides for your specific vehicle.</p>
+    </section>
+
+    <div class="ad-slot">
+      <!-- Google ad unit 1: paste your ad code here -->
+      <!--
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <section id="basics">
+      <h2>Monthly checks in ten minutes</h2>
+      <p>Do these on level ground with the engine off and cool, and consult your owner's manual for the correct way to check each item.</p>
+      <div class="pic"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=80" alt="Open car bonnet showing the engine bay" loading="lazy"></div>
+      <ul class="check">
+        <li><b>Tyres</b>Look for uneven wear, cuts or bulges and check the pressure when tyres are cold.</li>
+        <li><b>Lights</b>Test headlights, brake lights and indicators, ideally with a helper.</li>
+        <li><b>Fluids</b>Look at the levels of engine oil, coolant, brake and washer fluid against the marked limits.</li>
+        <li><b>Wipers and windscreen</b>Replace blades that smear and keep the glass clean inside and out.</li>
+        <li><b>Under the car</b>Check where you park for fresh drips or stains and note anything new.</li>
+      </ul>
+    </section>
+
+    <section id="tyres">
+      <h2>Tyre basics</h2>
+      <p>Tyres are the only part of the car that touches the road, so a little attention goes a long way for safety and comfort.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Check</th><th>What to look for</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td>Pressure</td><td>Match the figure in the manual or on the door-frame label</td><td>Affects grip, wear and comfort</td></tr>
+            <tr><td>Tread</td><td>Adequate depth across the whole tyre</td><td>Helps grip, especially in rain</td></tr>
+            <tr><td>Sidewalls</td><td>No cracks, cuts or bulges</td><td>Damage can weaken the tyre</td></tr>
+            <tr><td>Wear pattern</td><td>Even across the tread</td><td>Uneven wear may point to alignment issues</td></tr>
+            <tr><td>Spare tyre</td><td>Present, inflated and with tools</td><td>So you are ready for a puncture</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="fluids">
+      <h2>Fluids at a glance</h2>
+      <p>A general overview. Always follow your owner's manual and ask a mechanic when unsure.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Fluid</th><th>What it does</th><th>Good habit</th></tr></thead>
+          <tbody>
+            <tr><td>Engine oil</td><td>Lubricates moving engine parts</td><td>Check level regularly and change as scheduled</td></tr>
+            <tr><td>Coolant</td><td>Helps the engine keep a steady temperature</td><td>Check only when the engine is cool</td></tr>
+            <tr><td>Brake fluid</td><td>Transfers pedal force to the brakes</td><td>Have it inspected at services</td></tr>
+            <tr><td>Washer fluid</td><td>Keeps the windscreen clear</td><td>Top up with a suitable washer mix</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="lights">
+      <h2>Reading warning lights</h2>
+      <p>Dashboard symbols vary between models, so your manual is the final word. The colour is often a helpful first clue.</p>
+      <div class="lights">
+        <div class="lt r"><h3>Red</h3><p>Often signals something serious or a safety issue. Many manuals suggest stopping safely and checking before driving on.</p></div>
+        <div class="lt y"><h3>Amber</h3><p>Usually a caution or service reminder. Check the manual and arrange an inspection soon.</p></div>
+        <div class="lt g"><h3>Green or blue</h3><p>Normally informational, showing that a feature such as lights or cruise control is on.</p></div>
+      </div>
+    </section>
+
+    <section id="service">
+      <h2>A steady service rhythm</h2>
+      <p>Manufacturers publish recommended service intervals. Following them helps catch small problems before they grow.</p>
+      <div class="sched">
+        <div class="sd"><b>Monthly</b><p>Quick checks of tyres, lights and fluids.</p></div>
+        <div class="sd"><b>Seasonal</b><p>Prepare for weather: wipers, battery, cooling and tyres.</p></div>
+        <div class="sd"><b>Yearly</b><p>A professional inspection, even if nothing seems wrong.</p></div>
+        <div class="sd"><b>By the manual</b><p>Oil, filters and other parts at the intervals advised.</p></div>
+      </div>
+      <div class="gal" style="margin-top:34px">
+        <figure><div class="ph"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=600&q=80" alt="Mechanic working under a car" loading="lazy"></div><figcaption>Professionals spot what we cannot.</figcaption></figure>
+        <figure><div class="ph"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=600&q=80" alt="Mechanic inspecting an engine" loading="lazy"></div><figcaption>Regular inspections prevent surprises.</figcaption></figure>
+        <figure><div class="ph"><img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=600&q=80" alt="Oil being checked in a car engine" loading="lazy"></div><figcaption>Fresh oil keeps engines happy.</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="ad-slot">
+      <!-- Google ad unit 2: paste your ad code here -->
+      <!--
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <section id="faq">
+      <h2>Common questions</h2>
+      <details><summary>Does Autovanta sell cars, parts or repair services?</summary><p>No. Autovanta is an informational website. We do not sell vehicles, parts or services, and we do not give professional mechanical advice.</p></details>
+      <details><summary>How often should I service my car?</summary><p>Follow the intervals in your owner's manual, which depend on the vehicle and how it is used. A qualified mechanic can advise further.</p></details>
+      <details><summary>Can I keep driving with a warning light on?</summary><p>It depends on the light and the vehicle. Check your manual straight away, and if a light is red or the car feels unsafe, stop in a safe place and seek help.</p></details>
+      <details><summary>Where should I check tyre pressure?</summary><p>Use a reliable gauge when the tyres are cold and match the figure in the manual or on the door-frame label, not the number printed on the tyre itself.</p></details>
+    </section>
+
+    <section id="disclaimer" style="padding-bottom:0">
+      <div class="disclaimer" role="note">
+        <h3>Disclaimer</h3>
+        <p>The content on Autovanta is provided for general informational and educational purposes only. It is not professional mechanical, safety or legal advice and should not replace your vehicle's owner's manual or the guidance of a qualified mechanic.</p>
+        <p>Vehicles differ widely. Before carrying out any checks or repairs, consult your manual, take care around hot, moving or electrical parts and seek a qualified professional when unsure. Images are used for illustration only and do not represent or endorse any specific product, brand or service.</p>
+        <p>Autovanta does not sell products or services and makes no guarantees about results from applying the ideas shared here. Any decision you make is your own responsibility. Third-party advertising may appear on this site, and we are not responsible for the content of external advertisers.</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Autovanta home">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#fff"/><path d="M6 25a14 14 0 0 1 28 0" fill="none" stroke="#C8202F" stroke-width="3" stroke-linecap="round"/><path d="M20 25l7-9" stroke="#C8202F" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="25" r="2.5" fill="#C8202F"/></svg>
+          <span>Autovanta</span>
+        </a>
+        <p>An independent reading space about everyday car care, tyres and dashboard warning lights.</p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Autovanta. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
